@@ -1,0 +1,6 @@
+# Application, SQLAlchemy Core storage, analysis, and charts
+streamlit==1.56.0
+sqlalchemy==2.1.4
+pandas==3.0.2
+numpy==2.4.4
+plotly==7.1.0

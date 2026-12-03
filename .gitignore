@@ -1,0 +1,29 @@
+# Python
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cov]
+*.pyc
+*.pyo
+*$py.class
+
+# Environment variables
+.env
+
+# Streamlit
+.st_repl_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+
+# Jupyter
+.ipynb_checkpoints/
